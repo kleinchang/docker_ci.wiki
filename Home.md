@@ -1,6 +1,6 @@
 Welcome to the docker_ci wiki!
-![Live news](https://drive.google.com/open?id=1LFnm0Ef-KjWgbG_SJ_YopWuWLWc5kwpq)
-![Bookmark](https://drive.google.com/open?id=10aV9HagPAQjToQR28MloJsJF3H-7DFoI)
+![Live news](https://github.com/kleinchang/docker_ci/blob/readme/live.png)
+![Bookmark](https://github.com/kleinchang/docker_ci/blob/readme/favorites.png)
 
 # Header 1
 ## Header 2
